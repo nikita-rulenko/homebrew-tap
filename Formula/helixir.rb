@@ -1,26 +1,26 @@
 class Helixir < Formula
   desc "Graph-based persistent memory and reasoning layer for LLM agents"
   homepage "https://github.com/nikita-rulenko/Helixir"
-  version "0.16.0"
+  version "0.16.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.0/helixir-macos-arm64.tar.gz"
-      sha256 "91ef49766a5917585d7ea0a85117cf03bcaac2cd6d42d3f16e85e3382c6f4508"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.1/helixir-macos-arm64.tar.gz"
+      sha256 "8caf698abe69d5ccae814f20902e69a9baf51172d3b294b092b0c31e49634706"
     else
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.0/helixir-macos-x86_64.tar.gz"
-      sha256 "dd95b1d00e86b837ee7de5f1c1c2857fe7b0e7795aef29a26234924fa0063b42"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.1/helixir-macos-x86_64.tar.gz"
+      sha256 "5a29a12f7b495400954bf459e6174bd5821548760615c1227bc248679b4ff5f4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.0/helixir-linux-arm64.tar.gz"
-      sha256 "65230ee923b404583a1bf952662d25227b27f17273f856d9d3385002e50ac210"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.1/helixir-linux-arm64.tar.gz"
+      sha256 "9ecc50f3bb1e3b5e1d73a5c152fca78c8069395cafd175d1b178e5a78601816f"
     else
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.0/helixir-linux-x86_64.tar.gz"
-      sha256 "03a959da757d0ac08915c075ba59a19a94c3ca11a8ab9dc4e7d305bdecd3bdc9"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.16.1/helixir-linux-x86_64.tar.gz"
+      sha256 "c5fc6ca91241a22abbce95ae9c91180c9174b52a0af2aeb61ebfa731422a4c08"
     end
   end
 
