@@ -1,28 +1,28 @@
 class HelixirClient < Formula
   desc "Thin remote-agent client for an existing Helixir MCP gateway"
   homepage "https://github.com/nikita-rulenko/Helixir"
-  version "0.17.1"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.17.1/helixir-client-macos-arm64.tar.gz"
-      sha256 "5e84a90e45e8d56da8192bfe8fd5e7b2e1d23ac7a193a863ce8c21ba5b7f6c13"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-macos-arm64.tar.gz"
+      sha256 "d0168fbecd3d6e6814a0a5b05046e9ac81fcedf1b13a2a066848dc72beb7a8ae"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.17.1/helixir-client-macos-x86_64.tar.gz"
-      sha256 "60f540cf08221e529525c5cd2d1ccdc7baebaa50c92a63f9b2a36bcb71917254"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-macos-x86_64.tar.gz"
+      sha256 "cd4949ba3b6b58742816c44e16a56ae720b4e99b65206142f7161605f12a1f64"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.17.1/helixir-client-linux-arm64.tar.gz"
-      sha256 "eae412a8eacf7711cfb875be873bdf6f8b05899a692feba42a206a5670fefb20"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-linux-arm64.tar.gz"
+      sha256 "6578c5b5f21013a13ee77534f026aaab4f3e715ab27a2ff408f7e9c068c48c4f"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.17.1/helixir-client-linux-x86_64.tar.gz"
-      sha256 "72a79b2f92db6ae13e8d0b9c15fa88403b30e3033a72e10b862c19ea1695b92b"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-linux-x86_64.tar.gz"
+      sha256 "1502f14dbe1995113337d4e93d5eefc731e1fae9f320be347cf606a51cd89365"
     end
   end
 
@@ -49,6 +49,7 @@ class HelixirClient < Formula
     assert_path_exists libexec/"skills/helixir-memory/SKILL.md"
     assert_path_exists libexec/"integration/AGENTS.md"
     assert_path_exists libexec/"integration/SKILLS.md"
+    refute_path_exists libexec/"backend-image.json"
     refute_path_exists libexec/"helixir"
     refute_path_exists libexec/"helixir-mcp"
     refute_path_exists libexec/"schema"
