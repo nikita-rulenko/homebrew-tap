@@ -1,28 +1,27 @@
 class Helixir < Formula
   desc "Graph-based persistent memory and reasoning layer for LLM agents"
   homepage "https://github.com/nikita-rulenko/Helixir"
-  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-macos-arm64.tar.gz"
-      sha256 "4d38b85a02d4d20b9b8bc2e04f3f202f00ac6511fdd31223e4681044fab1da73"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-macos-arm64.tar.gz"
+      sha256 "6aeed95b8ca9df107c8897adf386541303a00f2daa3b1778a1053b4784d831ec"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-macos-x86_64.tar.gz"
-      sha256 "588a548a3e27b9cadf7f343a86c88d456a042e3f98591cdab8659feb87e52c72"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-macos-x86_64.tar.gz"
+      sha256 "9b2d439d74b9cc50be49bb79525c78d009a14b86ff19a0efbbf5b7e3dfa4eea1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-linux-arm64.tar.gz"
-      sha256 "9e0f4c4ba1581eb7183c6f8db5342bd0808a25e6db6cd975c31d743107b7872a"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-linux-arm64.tar.gz"
+      sha256 "5c6082348a5df58ffe80ccb9cf0492f4b420ec985adb4daf3241aea39f8d74cf"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-linux-x86_64.tar.gz"
-      sha256 "f3c8d5ed9e007e20aa173777e1cd4ddf564a1a7f259bd7ab39bc19006acd5685"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-linux-x86_64.tar.gz"
+      sha256 "f2e790c290c620749165d34971e4d3b6f7a36177cfdecfeeb1e80d80e3ffc688"
     end
   end
 

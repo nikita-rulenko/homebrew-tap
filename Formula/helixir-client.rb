@@ -1,28 +1,27 @@
 class HelixirClient < Formula
   desc "Thin remote-agent client for an existing Helixir MCP gateway"
   homepage "https://github.com/nikita-rulenko/Helixir"
-  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-macos-arm64.tar.gz"
-      sha256 "d0168fbecd3d6e6814a0a5b05046e9ac81fcedf1b13a2a066848dc72beb7a8ae"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-client-macos-arm64.tar.gz"
+      sha256 "260499c7d4ea023d24bd6f262c02d164db33d5c7b5e873e4905efa38ec82b0fd"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-macos-x86_64.tar.gz"
-      sha256 "cd4949ba3b6b58742816c44e16a56ae720b4e99b65206142f7161605f12a1f64"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-client-macos-x86_64.tar.gz"
+      sha256 "7e3a917d85f51ab09e740b8347570828b9321e0c78ae4d1f42f8e3d2fd5f1b25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-linux-arm64.tar.gz"
-      sha256 "6578c5b5f21013a13ee77534f026aaab4f3e715ab27a2ff408f7e9c068c48c4f"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-client-linux-arm64.tar.gz"
+      sha256 "953fe6e8c5c00cdbe2ab4fa95a133c0361fcdbf7c05935e6aa77491e4508046a"
     end
     on_intel do
-      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.0/helixir-client-linux-x86_64.tar.gz"
-      sha256 "1502f14dbe1995113337d4e93d5eefc731e1fae9f320be347cf606a51cd89365"
+      url "https://github.com/nikita-rulenko/Helixir/releases/download/v0.18.1/helixir-client-linux-x86_64.tar.gz"
+      sha256 "0a66cc67ab1422b7a9698de52e84a5c69f4c08b31b0fd48be8ebb963b9db4ad3"
     end
   end
 
